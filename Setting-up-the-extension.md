@@ -1,0 +1,15 @@
+# How to set the extension up so it can retrive information from a character on dnd beyond.
+
+1. Open [dndbeyond](www.dndbeyond.com)
+2. Open the character you want to use.
+![image](https://github.com/Jamster3000/cauldron20/assets/148760154/b759d5d1-2e81-423b-8f4d-04b987bb4629)
+
+***
+3. Once that is open you need to make the character public for the extension to be able to find the character. Go onto "Manage" on your character, then "character settings". Scroll to the bottom and under "character privacy" heading, make sure that it is set to "public"
+
+4. Now that you have done that, you can tell teh extension which character you want to use. At the top of the browser, you'll see a link for your character. Select just the numbers at the end, as those numbers is a unique identifier to your character. Copy those numbers.
+![image](https://github.com/Jamster3000/cauldron20/assets/148760154/525dec97-be9c-4c1c-9eb8-b325bea1d4db)
+
+***
+
+5. 
