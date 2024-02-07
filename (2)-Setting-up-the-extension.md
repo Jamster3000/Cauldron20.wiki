@@ -12,7 +12,7 @@
 
 ***
 
-4. Now that you have done that, you can tell teh extension which character you want to use. At the top of the browser, you'll see a link for your character. Select just the numbers at the end, as those numbers is a unique identifier to your character. Copy those numbers.
+4. Now that you have done that, you can tell the extension which character you want to use. At the top of the browser, you'll see a link for your character. Select just the numbers at the end, as those numbers are an unique identifier to your character. Copy those numbers.
 
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/525dec97-be9c-4c1c-9eb8-b325bea1d4db)
 
