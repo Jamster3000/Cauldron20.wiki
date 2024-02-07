@@ -7,6 +7,7 @@
 ***
 
 3. Once that is open you need to make the character public for the extension to be able to find the character. Go onto "Manage" on your character, then "character settings". Scroll to the bottom and under "character privacy" heading, make sure that it is set to "public"
+
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/49664bab-a203-4d21-82de-5403361abda4)
 
 ***
