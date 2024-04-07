@@ -14,7 +14,8 @@ There is currenlty only one way to install the extension.
 5. In this new window, ensure that developer mode is enabled. Once it is enabled it should look something like this:
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/a5d28f50-2a50-4e7c-a696-132edf5bb836)
 
-6. From there click on "load unpacked", then choose the folder that you had previously extracted in step 3.
+6. From there click on "load unpacked", then choose the folder that you had previously extracted in step 3. The folder you choose will be called "chrome-edge" this is the folder you need to choose for it to work, otherwise chrome won't recognise the contents as an extension.
+
 > [!NOTE]
 > Please make sure that the folder you select is called "Chrome-edge" other wise it will not work as intended.
 
