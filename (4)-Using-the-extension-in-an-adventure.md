@@ -1,5 +1,3 @@
-### If you are a Dungeon Master or Game Master then there is currently no use for this extension. For the time being this is only for players to use.
-
 So you should see a button at the bottom of the adventure:
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/34b32293-aade-499a-9cb2-c56cae571368)
 
