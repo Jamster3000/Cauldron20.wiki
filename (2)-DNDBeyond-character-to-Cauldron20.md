@@ -1,5 +1,3 @@
-# How to set the extension up so it can retrive information from a character on dnd beyond.
-
 1. Open [dndbeyond](www.dndbeyond.com)
 2. Open the character you want to use.
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/b759d5d1-2e81-423b-8f4d-04b987bb4629)
