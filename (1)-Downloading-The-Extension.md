@@ -1,7 +1,3 @@
-# Downloading the cauldron20 chrome extension
-
-
-
 There is currenlty only one way to download and install the extension.
 1. Go to the code where the extension is stored on github [code](https://github.com/Jamster3000/cauldron20)
 2. Next go onto the green code button and download as a zip file by clicking on "Download and Zip".
