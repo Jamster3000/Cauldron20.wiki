@@ -7,6 +7,7 @@
 3. Once that is open you need to make the character public for the extension to be able to find the character. Go onto "Manage" on your character, then "character settings". Scroll to the bottom and under "character privacy" heading, make sure that it is set to "public"
 
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/49664bab-a203-4d21-82de-5403361abda4)
+![dndbeyond character public](https://github.com/Jamster3000/cauldron20/assets/148760154/8eb4ce15-f0d0-4312-b48f-76eebf867685)
 
 ***
 
@@ -24,3 +25,4 @@
 Simply copy and paste your character's ID number into the "character ID" box then press the button "Fetch character info". This will take a couple of seconds before showing your character's name underneath meaning that it has gotten the information from your character.
 
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/88bf4f4e-d237-47bc-85c2-c90dcc963c71)
+![extenion character set up](https://github.com/Jamster3000/cauldron20/assets/148760154/63657c6b-5a4e-4601-8438-dcbfdf829d1f)
