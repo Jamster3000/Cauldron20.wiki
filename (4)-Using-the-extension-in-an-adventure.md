@@ -10,10 +10,6 @@ You'll see something like this when you open up your character sheet for as long
 
 There are a lot of buttons here to press, and they aren't here for your satisfaction to press. The buttons will make dedicated ability checks and saving throws for you in the chat where everyone else can see them.
 
-![image](https://github.com/Jamster3000/cauldron20/assets/148760154/932e9014-6622-4a29-8d70-c542d73fc757)
-
-By pressing the dexterity button, it makes a roll adding your modifier to the total (showing your modifier in brackets just so you and everyone else knows).
-
 ## Actions
 
 ![image](https://github.com/Jamster3000/cauldron20/assets/148760154/4368cc5a-d7fd-4b9c-be86-0c272308b417)
