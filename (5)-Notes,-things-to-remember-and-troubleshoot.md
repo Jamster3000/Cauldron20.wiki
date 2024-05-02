@@ -11,6 +11,9 @@
 ### Current Hit Points missing in character sheet
     * This is because your character name on cauldron doesn't match the same as the name of your character on [dndbeyond](www.dndbeyond.com)
 
+### { } Curly brackets are in some descriptions of items and features
+    * This is normally because they need to be replaced with a certain number from your character. This has to be changed in the code of the extension. You will likely see these even after several newer versions because there are huge amount of different numbers and factors to replace each one with. If you do see something like this please notify me (Jamster) on the offical discord server for cauldron (where cauldron20 is also at).
+
 # Notes and things to keep in mind
 * Please note that this is to impliment tools and character information into cauldron this does not in any way modify the character on [dndbeyond](www.dndbeyond.com)
 
