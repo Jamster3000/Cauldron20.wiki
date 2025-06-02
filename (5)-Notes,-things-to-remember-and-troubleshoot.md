@@ -1,20 +1,18 @@
 # Troubleshoot
-### The "view character Button" isn't there.
-* The nost likely answer could be because you haven't given cauldron20 your dndbeyond character ID yet.
-* Try refreshing the website as that can often help.
+### THe "Character Sheet" or/and Common action button isn't doing anything
+* This is likely because you haven't given Cauldron20 your dndbeyond character ID yet.
+* Try refreshing cauldron as this can sometimes help update it and fix any minor issues.
 <br>
 
 ### A page of the character sheet doesn't have all the information it should.
 * Try closing the character sheet and reopening it
 * Try refreshing the entire Cauldron-vtt page.
+* Delete your character in the Cauldron20 popup and add it back again
+* Use the `edit` button in the popup to edit the data so it's right.
 <br>
 
 ### Current Hit Points missing in character sheet
 * This is because your character name on cauldron doesn't match the same as the name of your character on [dndbeyond](www.dndbeyond.com)
-<br>
-
-### { } Curly brackets are in some descriptions of items and features
-* This is normally because they need to be replaced with a certain number from your character. This has to be changed in the code of the extension. You will likely see these even after several newer versions because there are huge amount of different numbers and factors to replace each one with. If you do see something like this please notify me (Jamster) on the offical discord server for cauldron (where cauldron20 is also at).
 <br>
 
 # Notes and things to keep in mind
